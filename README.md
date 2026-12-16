@@ -1,4 +1,5 @@
 ![gameview](https://github.com/chasemattin/ComputerGraphicsFinal/blob/main/gameview.png)
+
 My first shader was the waterfall effect behind the main scene. 
 It was created using a combination of scrolling textures and a sine wave moving to recreate the effect of a waterfall going down and also changing shape.
 I created the scrolling texture in MSPaint and added a Texture2D node. Then I added a tiling and offset node that multiplies with time and a direction variable.
