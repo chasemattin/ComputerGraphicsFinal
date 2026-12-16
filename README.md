@@ -19,3 +19,17 @@ I believe this is better because it shows the futuristic tech of Sparkster's swo
 
 ADD PICTURE HERE*****************************************************************
 
+My third shader was a blinking light with a diffuse with ambient shader.
+It was created using a combination of a sine wave, and the diffuse and ambient shader.
+I added a sine wave and time multiplied by a variable for speed. I then connected it to the emission.
+I also added a Texture2D with color to the Base Color part, and added two variables for metallic and smoothness.
+I changed both the speed variable, as well as the metallic and smoothness ones until I was happy with the result.
+I believe this is better because it identifies an enemy as a red blinking light which is easy for players to understand the meaning of.
+
+ADD PICTURE HERE*****************************************************************
+
+My final shader was a blinking glow around the player.
+It was created using a Fresnel effect connected to a sine wave.
+I made the Fresnel effect, connected it to my emission, the connected a sine node to the power. I connected a time node and speed variable to the sine wave.
+I then changed the speed to a desirable amount once added to the player.
+I believe this is better because it helps the player identify Sparkster better.
