@@ -6,7 +6,7 @@ I then added a Sine node which consisted of multiplying speed and time, position
 I then changed the value of the speed, frequency, and amplitude until I created something resembling a waterfall.
 I believe it is better because the physical geometry of the waterfall itself changes in real time, as well as keeping the scrolling textures.
 
-![shadergraph](https://github.com/chasemattin/graphicstutorial8/blob/main/gameview.png)
+![shadergraph](https://github.com/chasemattin/ComputerGraphicsFinal/blob/main/gameview.png)
 
 My second shader was the hologram shader used for the sword beam attack.
 It was created using a combination of scrolling textures as well as a Fresnel effect for the Rim Lighting, as well as changing the shader to transparent.
